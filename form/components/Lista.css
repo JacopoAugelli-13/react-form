@@ -1,0 +1,13 @@
+.containerLi {
+    background-color: burlywood;
+    border: 1px solid gray;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 40px 20px 0 20px;
+}
+
+input {
+    width: 10rem;
+    padding: 0 2rem 0 5px;
+    margin: 40px 20px 0 20px;
+}
